@@ -1,0 +1,148 @@
+# === General ===
+node_modules/
+dist/
+build/
+coverage/
+.DS_Store
+.env
+.env.*
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# === OS files ===
+Thumbs.db
+Desktop.ini
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+
+# === Logs & Temporary Files ===
+*.tmp
+*.temp
+*.out
+*.pid
+*.seed
+*.gz
+*.tgz
+
+# === Backend specific ===
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/.env.*
+backend/logs/
+backend/coverage/
+backend/uploads/
+backend/tmp/
+backend/*.sqlite
+
+# === Frontend specific ===
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+frontend/coverage/
+
+# === Docker ===
+docker-compose.override.yml
+.docker/
+*.pid
+*.sock
+*.tar
+*.img
+
+# === Testing ===
+jest-cache/
+jest-test-results.json
+cypress/videos/
+cypress/screenshots/
+
+# === Misc ===
+*.local
+*.lock
+# === General ===
+node_modules/
+dist/
+build/
+coverage/
+.DS_Store
+.env
+.env.*
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# === OS files ===
+Thumbs.db
+Desktop.ini
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+
+# === Logs & Temporary Files ===
+*.tmp
+*.temp
+*.out
+*.pid
+*.seed
+*.gz
+*.tgz
+
+# === Backend specific ===
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/.env.*
+backend/logs/
+backend/coverage/
+backend/uploads/
+backend/tmp/
+backend/*.sqlite
+
+# === Frontend specific ===
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+frontend/coverage/
+
+# === Docker ===
+docker-compose.override.yml
+.docker/
+*.pid
+*.sock
+*.tar
+*.img
+
+# === Testing ===
+jest-cache/
+jest-test-results.json
+cypress/videos/
+cypress/screenshots/
+
+# === Misc ===
+*.local
+*.lock
